@@ -49,15 +49,9 @@ I am currently building my programming fundamentals through **Phitron Batch 10**
   </a>
 </p>
 
-## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=transparent&hide_border=true&ring=00ff7f&fire=00ff7f&stroke=00ff7f&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=00ff7f&background=00000000" width="100%" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
-</p>
+
 
 ## 📫 Contact
 
